@@ -1,7 +1,3 @@
-li:has(a[style="color:#f1c40f"]) {
+li:has(a[title="Animatronic"]) {
     display: none !important;
-}
-
-body {
-    background-color: red !important;
 }
